@@ -1,0 +1,37 @@
+name: Weekly Walk-Forward Parameter Optimizer
+
+on:
+  schedule:
+    # 04:30 UTC = 10:00 AM IST every Saturday
+    - cron: '30 4 * * 6'
+  workflow_dispatch: # Enables manual 1-click optimization anytime
+
+permissions:
+  contents: write
+
+jobs:
+  walk-forward-backtest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Set Up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install Dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run Walk-Forward Backtest & Parameter Optimization
+        run: python nifty50_intraday_system.py --mode backtest
+
+      - name: Commit Optimized Strategy & Backtest CSVs
+        run: |
+          git config user.name "Walk-Forward Optimizer Bot"
+          git config user.email "bot@https://github.com"
+          git add *.csv
+          git diff --quiet && git diff --staged --quiet || (git commit -m "Update weekly WFO parameters and backtest logs" && git push)
