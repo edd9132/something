@@ -68,7 +68,7 @@ STRATEGY_GRIDS = {
         "atr_tp": [1.6, 2.0, 2.5],
     },
     "SUPERTREND_RSI": {
-        "filter_thresh":,
+        "filter_thresh": [55,60],
         "atr_sl": [1.0, 1.3],
         "atr_tp": [2.0, 2.5],
     },
