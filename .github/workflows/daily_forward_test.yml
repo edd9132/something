@@ -1,0 +1,37 @@
+name: Daily NIFTY 50 Forward Test
+
+on:
+  schedule:
+    # 03:45 UTC = 09:15 AM IST (Monday to Friday)
+    - cron: '45 3 * * 1-5'
+  workflow_dispatch: # Enables manual 1-click run from your phone or PC
+
+permissions:
+  contents: write
+
+jobs:
+  forward-test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 380 # Covers 9:15 AM to 3:15 PM IST + buffer
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Set Up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install Dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run Live Forward Tester (09:15 AM - 03:15 PM IST)
+        run: python nifty50_intraday_system.py --mode forward
+
+      - name: Commit Updated Daily & Monthly CSV Logs
+        run: |
+          git config user.name "Intraday Forward Bot"
+          git config user.email "bot@https://github.com"
+          git add *.csv
+          git diff --quiet && git diff --staged --quiet || (git commit -m "Update daily forward-test logs" && git push)
