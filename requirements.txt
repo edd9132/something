@@ -1,0 +1,4 @@
+yfinance
+pytz
+pandas
+numpy
