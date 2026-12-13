@@ -2,9 +2,8 @@ name: Weekly Walk-Forward Parameter Optimizer
 
 on:
   schedule:
-    # 04:30 UTC = 10:00 AM IST every Saturday
     - cron: '30 4 * * 6'
-  workflow_dispatch: # Enables manual 1-click optimization anytime
+  workflow_dispatch:
 
 permissions:
   contents: write
