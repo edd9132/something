@@ -2,9 +2,12 @@ name: Daily NIFTY 50 Forward Test
 
 on:
   schedule:
-    # 03:45 UTC = 09:15 AM IST (Monday to Friday)
-    - cron: '45 3 * * 1-5'
-  workflow_dispatch: # Enables manual 1-click run from your phone or PC
+    - cron: '50 3 * * 1-5'
+  workflow_dispatch:
+
+concurrency:
+  group: nifty50-forward-test
+  cancel-in-progress: false
 
 permissions:
   contents: write
@@ -12,7 +15,7 @@ permissions:
 jobs:
   forward-test:
     runs-on: ubuntu-latest
-    timeout-minutes: 380 # Covers 9:15 AM to 3:15 PM IST + buffer
+    timeout-minutes: 355
 
     steps:
       - name: Checkout Repository
@@ -26,7 +29,7 @@ jobs:
       - name: Install Dependencies
         run: pip install -r requirements.txt
 
-      - name: Run Live Forward Tester (09:15 AM - 03:15 PM IST)
+      - name: Run Live Forward Tester (09:20 AM - 03:10 PM IST)
         run: python nifty50_intraday_system.py --mode forward
 
       - name: Commit Updated Daily & Monthly CSV Logs
