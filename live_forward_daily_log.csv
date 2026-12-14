@@ -1,0 +1,4 @@
+Date,Strategy,Stock,Direction,Entry_Time,Entry_Price,Exit_Time,Exit_Price,Exit_Reason,Qty,Gross_PnL,Charges,Net_PnL,Capital,Params_Used
+2026-12-14,EMA_VOL_VWAP,WIPRO,LONG,10:00:13,199.33,10:24:46,198.78,StopLoss,1003,-551.41,199.65,-751.07,9999248.93,"{'filter_thresh': 1.6, 'atr_sl': 0.8, 'atr_tp': 2.2}"
+2026-12-14,EMA_VOL_VWAP,POWERGRID,LONG,11:30:48,267.05,14:15:54,266.29,StopLoss,748,-570.92,199.47,-770.39,9998478.54,"{'filter_thresh': 1.6, 'atr_sl': 0.8, 'atr_tp': 2.2}"
+2026-12-14,EMA_VOL_VWAP,SBILIFE,SHORT,12:00:37,1778.84,15:10:52,1774.25,EOD_SquareOff,112,513.54,198.97,314.57,9998793.11,"{'filter_thresh': 1.6, 'atr_sl': 0.8, 'atr_tp': 2.2}"
