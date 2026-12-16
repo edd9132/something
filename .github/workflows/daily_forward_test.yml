@@ -1,13 +1,11 @@
 name: Daily NIFTY 50 Forward Test
 
 on:
-  schedule:
-    - cron: '50 3 * * 1-5'
   workflow_dispatch:
 
 concurrency:
   group: nifty50-forward-test
-  cancel-in-progress: false
+  cancel-in-progress: true
 
 permissions:
   contents: write
@@ -37,4 +35,8 @@ jobs:
           git config user.name "Intraday Forward Bot"
           git config user.email "bot@https://github.com"
           git add *.csv
-          git diff --quiet && git diff --staged --quiet || (git commit -m "Update daily forward-test logs" && git push)
+          if ! git diff --quiet || ! git diff --staged --quiet; then
+            git commit -m "Update daily forward-test logs"
+            git pull --rebase origin main
+            git push origin main
+          fi
