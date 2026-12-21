@@ -10,3 +10,5 @@ Date,Strategy,Stock,Direction,Entry_Time,Entry_Price,Exit_Time,Exit_Price,Exit_R
 2026-12-18,EMA_VOL_VWAP,NESTLEIND,LONG,10:00:01,1307.16,10:57:41,1315.34,TakeProfit,153,1251.06,200.62,1050.44,9997482.54,"{'filter_thresh': 1.6, 'atr_sl': 0.8, 'atr_tp': 2.2}"
 2026-12-18,EMA_VOL_VWAP,BHARTIARTL,SHORT,12:00:37,2003.1,12:49:41,1987.17,TakeProfit,99,1577.33,197.52,1379.81,9998862.36,"{'filter_thresh': 1.6, 'atr_sl': 0.8, 'atr_tp': 2.2}"
 2026-12-18,EMA_VOL_VWAP,SBIN,LONG,11:30:43,1096.72,15:10:55,1102.78,EOD_SquareOff,182,1102.81,200.15,902.66,9999765.01,"{'filter_thresh': 1.6, 'atr_sl': 0.8, 'atr_tp': 2.2}"
+2026-12-21,EMA_VOL_VWAP,ONGC,SHORT,12:15:51,216.57,12:22:15,217.11,StopLoss,923,-501.57,200.14,-701.72,9999063.29,"{'filter_thresh': 1.6, 'atr_sl': 0.8, 'atr_tp': 2.2}"
+2026-12-21,EMA_VOL_VWAP,BRITANNIA,SHORT,12:45:45,4839.83,15:10:27,4837.67,EOD_SquareOff,41,88.66,198.39,-109.73,9998953.57,"{'filter_thresh': 1.6, 'atr_sl': 0.8, 'atr_tp': 2.2}"
