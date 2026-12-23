@@ -16,3 +16,7 @@ Date,Strategy,Stock,Direction,Entry_Time,Entry_Price,Exit_Time,Exit_Price,Exit_R
 2026-12-22,EMA_VOL_VWAP,INFY,SHORT,10:30:55,1111.28,11:38:11,1115.18,StopLoss,179,-698.64,199.27,-897.9,9997437.1,"{'filter_thresh': 1.6, 'atr_sl': 0.8, 'atr_tp': 2.2}"
 2026-12-22,EMA_VOL_VWAP,MARUTI,SHORT,12:45:20,13513.3,13:02:04,13551.04,StopLoss,14,-528.36,189.45,-717.81,9996719.3,"{'filter_thresh': 1.6, 'atr_sl': 0.8, 'atr_tp': 2.2}"
 2026-12-22,EMA_VOL_VWAP,ADANIPORTS,LONG,14:15:46,1818.36,14:53:22,1813.67,StopLoss,109,-511.52,197.95,-709.46,9996009.83,"{'filter_thresh': 1.6, 'atr_sl': 0.8, 'atr_tp': 2.2}"
+2026-12-23,EMA_VOL_VWAP,APOLLOHOSP,SHORT,10:00:19,9557.09,10:25:05,9492.83,TakeProfit,20,1285.24,190.5,1094.74,9997104.57,"{'filter_thresh': 1.6, 'atr_sl': 0.8, 'atr_tp': 2.2}"
+2026-12-23,EMA_VOL_VWAP,DRREDDY,LONG,09:45:15,1345.37,10:26:09,1339.03,StopLoss,148,-938.0,198.65,-1136.65,9995967.92,"{'filter_thresh': 1.6, 'atr_sl': 0.8, 'atr_tp': 2.2}"
+2026-12-23,EMA_VOL_VWAP,CIPLA,LONG,09:45:15,1535.21,12:22:00,1549.35,TakeProfit,130,1838.21,200.5,1637.71,9997605.63,"{'filter_thresh': 1.6, 'atr_sl': 0.8, 'atr_tp': 2.2}"
+2026-12-23,EMA_VOL_VWAP,JSWSTEEL,SHORT,10:30:27,1302.14,15:10:34,1300.16,EOD_SquareOff,153,302.94,199.08,103.86,9997709.49,"{'filter_thresh': 1.6, 'atr_sl': 0.8, 'atr_tp': 2.2}"
